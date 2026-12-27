@@ -1,3 +1,8 @@
+Tudo isso foi gerado automaticamente pelo agente do openbot + cursor groq 4.7.
+Foi utilizada 14 requests do coontext7-mcp e utilizado o Playwright MCP para realizar os testes da pagina web
+
+Segue abaixo oque o site em si faz,
+
 # Demo: Next.js + Better Auth + GitHub + SQLite
 
 Demo simples de login com GitHub. A home mostra se você está logado.
